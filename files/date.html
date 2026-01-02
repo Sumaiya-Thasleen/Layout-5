@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 5</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+ <style>
+        .form-wrapper {
+            max-width: 900px;
+            margin: 60px auto;
+        }
+
+        .custom-input {
+            height: 65px;
+            border-radius: 14px;
+            font-size: 18px;
+            padding-right: 60px;
+        }
+
+        .input-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 22px;
+            color: #444;
+            cursor: pointer;
+        }
+
+        .label-text {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .btn-back {
+            height: 65px;
+            font-size: 22px;
+            border-radius: 14px;
+            border: 2px solid #000;
+            background: #fff;
+        }
+
+        .btn-continue {
+            height: 65px;
+            font-size: 22px;
+            border-radius: 14px;
+            background: #1fa237;
+            border: none;
+        }
+
+        .btn-continue:hover {
+            background: #178b2f;
+        }
+    </style>
+</head>
+
+<body>
+    <!---------navbar---------------->
+
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="../images/logo.png" class="rounded-circle" style="width: 50px;" alt="logo">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav mx-auto gap-4 fw-semibold">
+                    <li class="nav-item"><a class="nav-link " href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pack.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link " href="accomodation .html">Accommodation</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="transport.html">Transport</a></li>
+                    <li class="nav-item"><a class="nav-link " href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+
+
+           <!-- TOP BAR -->
+                <div class="d-flex align-items-center gap-3">
+
+                    <div class="bg-success text-white rounded-circle p-2"><li><a class="dropdown-item" href="notification.html"> <i class="bi bi-bell"></i></a></li>
+                       
+                    </div>
+
+                    <div class="bg-success text-white rounded-circle p-2">
+                        <i class="bi bi-headphones"></i>
+                    </div>
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">
+
+                            <img src="logo.png" class="profile-img me-2 rounded-circle w-10">
+
+                            <div>
+                                <strong>Mike.R</strong>
+                                <span class="status-dot"></span><br>
+                                <small class="text-muted">Mike@gmail.com</small>
+                            </div>
+                        </a>
+
+                        <!-- DROPDOWN MENU -->
+                        <ul class="dropdown-menu dropdown-menu-end">
+
+                            <li class="profile-header">My Profile</li>
+
+                            <li><a class="dropdown-item" href="personal.html">Account settings</a></li>
+                            <li><a class="dropdown-item" href="booking.html">Booking Details</a></li>
+                            <li><a class="dropdown-item" href="notification.html">Notifications</a></li>
+                            <li><a class="dropdown-item" href="contact.html">Help</a></li>
+
+                            <li class="text-center my-3"><a class="dropdown-item" href="../index.html"><button class="btn logout-btn">Logout</button></a>
+                                
+                            </li>
+
+                        </ul>
+                    </div>
+
+
+
+
+
+                </div>
+
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="container my-4">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="search-box d-flex align-items-center justify-content-between">
+                    <input type="text" placeholder="Search" class="w-100">
+                    <div class="search-icon ms-3">
+                        <i class="bi bi-search text-success"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-------------------------------------------------------------------------------------------------------------------------------->
+    <!---------------------------------------------------------------------------------------------------------------------------------->
+    <!---------------------------------------------------------------------------------------------------------------------------------->
+    <div class="container my-4">
+
+        <!-- Progress Header -->
+        <div class="progress-box shadow-sm">
+            <div class="steps">
+
+                <div class="step completed">
+                    <div class="circle check">1</div>
+                    <p>Transport Type</p>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step">
+                    <div class="circle">2</div>
+                    <p>Route</p>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step active">
+                    <div class="circle">✔</div>
+                    <p>Date & Time</p>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step">
+                    <div class="circle">4</div>
+                    <p>Passenger Info</p>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step">
+                    <div class="circle">5</div>
+                    <p>Confirmation</p>
+                </div>
+
+            </div>
+        </div>
+        <!------------------------------------------------------------------------------------>
+        <!--------------------------------------------------------------------------------------->
+      
+        
+
+   
+</head>
+<body>
+
+<div class="container form-wrapper">
+
+    <h2 class="text-center fw-bold mb-5">Select Date & Time</h2>
+
+    <!-- Travel Date -->
+    <div class="mb-4">
+        <div class="label-text">
+            <i class="bi bi-calendar"></i> Travel Date
+        </div>
+        <div class="position-relative">
+            <input type="date" id="travelDate" class="form-control custom-input">
+            <label for="travelDate" class="input-icon">
+                
+            </label>
+        </div>
+    </div>
+
+    <!-- Departure Time -->
+    <div class="mb-5">
+        <div class="label-text">
+            <i class="bi bi-clock"></i> Departure Time
+        </div>
+        <div class="position-relative">
+            <input type="time" id="departureTime" class="form-control custom-input">
+            <label for="departureTime" class="input-icon">
+               
+            </label>
+        </div>
+    </div>
+
+   
+   <!-- Buttons -->
+    <div class="row g-4">
+        <div class="col-md-6">
+           <a class="dropdown-item" href="route.html"></a>  <button class="btn btn-back w-100">Back</button></div>
+        </div>
+        <div class="col-md-6">
+           <a class="dropdown-item" href="pass.html">   <button class="btn btn-continue text-white w-100">Continue</button></a>
+        </div>
+        
+    </div>
+
+</div>
+<footer class="footer py-5">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Logo -->
+      <div class="col-md-3 mb-4">
+        <img src="../images/logo.png" class="rounded-circle mb-3"style="width: 90px;" alt="Logo">
+      </div>
+
+      <!-- About Us -->
+      <div class="col-md-2 mb-4">
+        <h5>About Us</h5>
+        <ul>
+          <li><i class="bi bi-people"></i><a href="#">Who We Are</a></li>
+          <li><i class="bi bi-bullseye"></i><a href="#">Our Mission</a></li>
+          <li><i class="bi bi-gear"></i><a href="#">How It Works</a></li>
+          <li><i class="bi bi-award"></i><a href="#">Success</a></li>
+          <li><i class="bi bi-sun"></i><a href="#">Vacations</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><i class="bi bi-search"></i><a href="#">Browse</a></li>
+          <li><i class="bi bi-box"></i><a href="#">Packages</a></li>
+          <li><i class="bi bi-bus-front"></i><a href="#">Transport</a></li>
+          <li><i class="bi bi-house-door"></i><a href="#">Accommodation</a></li>
+          <li><i class="bi bi-question-circle"></i><a href="#">Help</a></li>
+        </ul>
+      </div>
+
+      <!-- Explore -->
+      <div class="col-md-2 mb-4">
+        <h5>Explore</h5>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i><a href="#">Kodaikanal</a></li>
+          <li><i class="bi bi-bricks"></i><a href="#">Caves</a></li>
+          <li><i class="bi bi-water"></i><a href="#">Boatings</a></li>
+          <li><i class="bi bi-people"></i><a href="#">Family</a></li>
+          <li><i class="bi bi-house-heart"></i><a href="#">Cottages</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3 mb-4">
+        <h5>Contact & Social</h5>
+        <ul>
+          <li><i class="bi bi-geo"></i>123 Saik Street, Kodaikanal, TN</li>
+          <li><i class="bi bi-telephone"></i>+91 78679 80688</li>
+          <li><i class="bi bi-envelope"></i>kodai@kodaicottages.com</li>
+        </ul>
+
+        <h5 class="mt-4">Follow us :</h5>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      <p class="mb-1">© 2025 Kodaikanal Vacation. All rights reserved.</p>
+      <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>

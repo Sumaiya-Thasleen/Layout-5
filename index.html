@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 5</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!---------navbar---------------->
+
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" class="rounded-circle" style="width: 50px;" alt="logo">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav mx-auto gap-4 fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="files/pack.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="files/accomodation .html">Accommodation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="files/transport.html">Transport</a></li>
+                    <li class="nav-item"><a class="nav-link" href="files/contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- TOP BAR -->
+                <div class="d-flex align-items-center gap-3">
+
+                    <div class="bg-success text-white rounded-circle p-2"><li><a class="dropdown-item" href="files/notification.html"> <i class="bi bi-bell"></i></a></li>
+                       
+                    </div>
+
+                    <div class="bg-success text-white rounded-circle p-2">
+                        <i class="bi bi-headphones"></i>
+                    </div>
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">
+
+                            <img src="logo.png" class="profile-img me-2 rounded-circle w-10">
+
+                            <div>
+                                <strong>Mike.R</strong>
+                                <span class="status-dot"></span><br>
+                                <small class="text-muted">Mike@gmail.com</small>
+                            </div>
+                        </a>
+
+                        <!-- DROPDOWN MENU -->
+                        <ul class="dropdown-menu dropdown-menu-end">
+
+                            <li class="profile-header">My Profile</li>
+
+                            <li><a class="dropdown-item" href="files/personal.html">Account settings</a></li>
+                            <li><a class="dropdown-item" href="files/booking.html">Booking Details</a></li>
+                            <li><a class="dropdown-item" href="files/notification.html">Notifications</a></li>
+                            <li><a class="dropdown-item" href="files/contact.html">Help</a></li>
+
+                            <li class="text-center my-3"><a class="dropdown-item" href="index.html"><button class="btn logout-btn">Logout</button></a>
+                                
+                            </li>
+
+                        </ul>
+                    </div>
+
+
+
+
+
+                </div>
+                        
+
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="container my-4">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="search-box d-flex align-items-center justify-content-between">
+                    <input type="text" placeholder="Search" class="w-100">
+                    <div class="search-icon ms-3">
+                        <i class="bi bi-search text-success"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--------------------------->
+
+
+
+
+
+
+    <section class="hero-section d-flex align-items-center">
+        <div class="container hero-content">
+            <div class="row">
+                <div class="col-lg-7">
+
+                    <h1 class="display-4 fw-bold">
+                        Explore the Kodaikanal
+                    </h1>
+
+                    <h2 class="fw-semibold mb-3">
+                        Destination Your Way
+                    </h2>
+
+                    <p class="mb-4 fs-5">
+                        Find Unforgettable trips, adventures, and<br>
+                        escapes around the City
+                    </p>
+
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-success px-4 py-2 fw-semibold rounded-pill">
+                            Plan Your trip
+                        </a>
+
+                        <a href="#" class="hero-btn-outline">
+                            Enquiry →
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------------------------->
+
+
+
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <!-- Title -->
+            <h2 class="text-center why-title">
+                Why Choose Us!
+            </h2>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-card">
+                        <img src="images/pic3 (1).png" alt="">
+                        <p class="why-text">
+                            “Trusted by 1Million travellers”
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-card">
+                        <img src="images/pic3 (2).png" alt="">
+                        <p class="why-text">
+                            “Best Price Guarantee”
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-card">
+                        <img src="images/pic3 (3).png" alt="">
+                        <p class="why-text">
+                            “Certified Travel Experts”
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-card">
+                        <img src="images/pic3 (4).png" alt="">
+                        <p class="why-text">
+                            “24/7 Customer Support”
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!------------------------>
+
+
+
+
+    <section class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 about-content">
+
+                    <!-- Title -->
+                    <div class="about-title">
+                        <span>ABOUT US</span>
+                    </div>
+
+                    <!-- Text -->
+                    <p class="about-text">
+                        Welcome to <strong>[Kodaikanal Cottages]</strong>, your trusted platform for discovering the
+                        best cottages, rooms, and travel services in Kodaikanal. We are dedicated to
+                        making your stay in the Princess of Hills smooth, affordable, and memorable —
+                        with the support of our verified partners (brokers) who guide you every step of
+                        the way.
+                    </p>
+
+                    <p class="about-text">
+                        At the heart of our service is our strong community of partners who make every
+                        guest feel welcomed and well-guided. Their local knowledge, prompt assistance,
+                        and commitment to quality help transform every stay into a beautiful hill-station
+                        experience.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------------------------------------------------------------------------------->
+
+
+
+    <div class="container my-5">
+        <div class="section-wrapper">
+
+            <!-- Title -->
+            <h2 class="section-title">Popular Places In Kodaikanal</h2>
+
+            <!-- Cards -->
+            <div class="row g-5 justify-content-center">
+
+                <!-- Kodaikanal Lake -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="accommodation.html" class="place-link">
+                        <div class="place-card">
+                            <img src="images/pic5.png" Kodaikanal Lake">
+                            <h5>Kodaikanal Lake</h5>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Coaker’s Walk -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="place-card">
+                        <img src="images/pic6.png" alt="Coaker’s Walk">
+                        <h5>Coaker’s Walk</h5>
+                    </div>
+                </div>
+
+                <!-- Bryant Park -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="place-card">
+                        <img src="images/pic8.png" alt="Bryant Park">
+                        <h5>Bryant Park</h5>
+                    </div>
+                </div>
+
+                <!-- Pillar Rocks -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="place-card">
+                        <img src="images/pic7.png" alt="Pillar Rocks">
+                        <h5>Pillar Rocks</h5>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!------------------------------->
+
+
+
+
+    <div class="container my-5">
+        <div class="packages-wrapper">
+
+            <!-- Title -->
+            <h2 class="section-title">Exclusive Packages</h2>
+
+            <div class="row g-5 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card package-card">
+                        <img src="images/pic9 (1).png" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Standard Cottage Package</h5>
+                            <span class="price-badge">₹2,499 / Night</span>
+                            <p class="mt-2 mb-2">Double bed with basic amenities</p>
+                            <a href="#" class="view-details">View details →</a>
+                            <div class="text-center mt-4">
+                                <button class="book-btn">Book now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card package-card">
+                        <img src="images/pic9 (2).png" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Deluxe Lake View Package</h5>
+                            <span class="price-badge">₹3,999 / Night</span>
+                            <p class="mt-2 mb-2">Private balcony with scenic view</p>
+                            <a href="#" class="view-details">View details →</a>
+                            <div class="text-center mt-4">
+                                <button class="book-btn">Book now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card package-card">
+                        <img src="images/pic9 (3).png" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Hilltop Cottage Package</h5>
+                            <span class="price-badge">₹5,499 / Night</span>
+                            <p class="mt-2 mb-2">Premium cottage with panoramic valley view</p>
+                            <a href="#" class="view-details">View details →</a>
+                            <div class="text-center mt-4">
+                                <button class="book-btn">Book now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!------------------------------------->
+
+
+
+
+    <div class="container my-5">
+        <h2 class="section-title">What Say Our Clients</h2>
+
+        <div class="slider-wrapper">
+            <div class="slider-track">
+
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <img src="images/pic10 (1).png">
+                    <h4>Andreya</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Trusted Partner</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Honest pricing and smooth coordination from enquiry to checkout
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <img src="images/pic10 (2).png">
+                    <h4>Sathish Kumar</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Smooth Booking</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Smooth booking experience. Everything was handled quickly and the cottage was exactly as shown.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <img src="images/pic10 (3).png">
+                    <h4>Liyanas</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Great Support</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Great service! Partner shared all details clearly and arranged cab and campfire perfectly.
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <img src="images/pic10 (4).png">
+                    <h4>Lincon</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Great Support</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Great service! Partner shared all details clearly and arranged cab and campfire perfectly.
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <img src="images/pic10 (5).png">
+                    <h4>Lorna</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Great Support</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Great service! Partner shared all details clearly and arranged cab and campfire perfectly.
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <img src="images/pic10 (6).png">
+                    <h4>Sumaiya</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Great Support</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Great service! Partner shared all details clearly and arranged cab and campfire perfectly.
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <img src="images/pic10 (7).png">
+                    <h4>Faizal</h4>
+                    <div class="stars">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <p class="mt-3">Great Support</p>
+                    <div class="review-score">(10/10) Reviews</div>
+                    <p class="testimonial-text">
+                        Great service! Partner shared all details clearly and arranged cab and campfire perfectly.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+<!-------------------------------->
+
+   
+  
+
+<div class="container py-5">
+  <h2 class="faq-title">FAQ</h2>
+
+  <div class="accordion" id="faqAccordion">
+
+    <!-- Q1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+          Q1. How do I book a cottage through your platform?
+        </button>
+      </h2>
+      <div id="q1" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          After you select a cottage, you will see the contact details of the assigned agent at the bottom of the page.
+          You can call the agent directly for availability, pricing, photos, and confirmation.
+          The agent will guide you through the entire booking process.
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+          Q2. Are the cottages verified and safe?
+        </button>
+      </h2>
+      <div id="q2" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Yes. All cottages listed on our platform are verified by our team and trusted agents
+          to ensure safety, cleanliness, and quality standards.
+          Only genuine and reliable properties are included.
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">
+          Q3. What services can I add along with my stay?
+        </button>
+      </h2>
+      <div id="q3" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          You can request cab sightseeing, car or bike rentals, campfire and BBQ,
+          honeymoon decoration, food delivery, pick-up/drop services, and more.
+          Your agent will arrange everything based on your needs.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!------------------------>
+
+
+ 
+
+
+<footer class="footer py-5">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Logo -->
+      <div class="col-md-3 mb-4">
+        <img src="images/logo.png" class="rounded-circle mb-3"style="width: 90px;" alt="Logo">
+      </div>
+
+      <!-- About Us -->
+      <div class="col-md-2 mb-4">
+        <h5>About Us</h5>
+        <ul>
+          <li><i class="bi bi-people"></i><a href="#">Who We Are</a></li>
+          <li><i class="bi bi-bullseye"></i><a href="#">Our Mission</a></li>
+          <li><i class="bi bi-gear"></i><a href="#">How It Works</a></li>
+          <li><i class="bi bi-award"></i><a href="#">Success</a></li>
+          <li><i class="bi bi-sun"></i><a href="#">Vacations</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><i class="bi bi-search"></i><a href="#">Browse</a></li>
+          <li><i class="bi bi-box"></i><a href="#">Packages</a></li>
+          <li><i class="bi bi-bus-front"></i><a href="#">Transport</a></li>
+          <li><i class="bi bi-house-door"></i><a href="#">Accommodation</a></li>
+          <li><i class="bi bi-question-circle"></i><a href="#">Help</a></li>
+        </ul>
+      </div>
+
+      <!-- Explore -->
+      <div class="col-md-2 mb-4">
+        <h5>Explore</h5>
+        <ul>
+          <li><i class="bi bi-geo-alt"></i><a href="#">Kodaikanal</a></li>
+          <li><i class="bi bi-bricks"></i><a href="#">Caves</a></li>
+          <li><i class="bi bi-water"></i><a href="#">Boatings</a></li>
+          <li><i class="bi bi-people"></i><a href="#">Family</a></li>
+          <li><i class="bi bi-house-heart"></i><a href="#">Cottages</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3 mb-4">
+        <h5>Contact & Social</h5>
+        <ul>
+          <li><i class="bi bi-geo"></i>123 Saik Street, Kodaikanal, TN</li>
+          <li><i class="bi bi-telephone"></i>+91 78679 80688</li>
+          <li><i class="bi bi-envelope"></i>kodai@kodaicottages.com</li>
+        </ul>
+
+        <h5 class="mt-4">Follow us :</h5>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      <p class="mb-1">© 2025 Kodaikanal Vacation. All rights reserved.</p>
+      <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
